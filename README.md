@@ -40,3 +40,7 @@ Los límites y el contexto que da la propia sesión, y `git rev-parse` para sabe
 claude plugin validate .
 claude plugin test .
 ```
+
+## Licencia
+
+[MIT](LICENSE).
