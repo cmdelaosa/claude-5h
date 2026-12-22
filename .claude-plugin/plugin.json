@@ -6,5 +6,6 @@
   "author": {
     "name": "cmdelaosa"
   },
-  "repository": "https://github.com/cmdelaosa/claude-5h"
+  "repository": "https://github.com/cmdelaosa/claude-5h",
+  "license": "MIT"
 }
