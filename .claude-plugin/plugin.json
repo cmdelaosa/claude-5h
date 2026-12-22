@@ -1,0 +1,10 @@
+{
+  "name": "5h",
+  "version": "0.1.0",
+  "description": "Línea de estado con los límites de uso; /gps abre el panel con proyecto, rama, contexto y límites, con barras.",
+  "types": "./types/index.d.ts",
+  "author": {
+    "name": "cmdelaosa"
+  },
+  "repository": "https://github.com/cmdelaosa/claude-5h"
+}

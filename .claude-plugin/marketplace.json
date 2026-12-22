@@ -1,0 +1,6 @@
+{
+  "name": "claude-5h",
+  "description": "Plugin de Claude Code con los límites de uso en la línea de estado.",
+  "owner": { "name": "cmdelaosa" },
+  "plugins": [{ "name": "5h", "source": "./" }]
+}
